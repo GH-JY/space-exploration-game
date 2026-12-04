@@ -31,9 +31,10 @@ export function drawHUD(ctx, state) {
   ctx.fillText('CARGO: ' + cargo, bx, 70);
 
   // ── discovery log ───────────────────────────────────────────────
-  const logX = W - 280, logY = 18, logW = 262, lineH = 18;
-  const visEntries = log.slice(0, 8);
-  const logH = 24 + visEntries.length * lineH;
+  // Two lines per entry: site name, then its finding as a dimmer subtitle.
+  const logX = W - 280, logY = 18, logW = 262, entryH = 30;
+  const visEntries = log.slice(0, 6);
+  const logH = 24 + visEntries.length * entryH;
 
   ctx.fillStyle = 'rgba(0,0,0,0.6)';
   ctx.fillRect(logX, logY, logW, Math.max(logH, 32));
@@ -47,9 +48,14 @@ export function drawHUD(ctx, state) {
     ctx.fillText('— no entries yet —', logX + 8, logY + 32);
   } else {
     visEntries.forEach((e, i) => {
+      const ey = logY + 24 + i * entryH;
       ctx.fillStyle = e.fresh ? '#a0ffb0' : '#8aaabb';
       ctx.font = '11px monospace';
-      ctx.fillText('▸ ' + e.name, logX + 8, logY + 24 + i * lineH);
+      ctx.fillText('▸ ' + e.name, logX + 8, ey);
+      ctx.fillStyle = e.fresh ? '#60c880' : '#5a7a8a';
+      ctx.font = '10px monospace';
+      const sub = e.finding.length > 40 ? e.finding.slice(0, 39) + '…' : e.finding;
+      ctx.fillText('  ' + sub, logX + 8, ey + 13);
     });
   }
 
