@@ -1,6 +1,8 @@
 # Space Surveyor
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--space--exploration--game-blue?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0tMiAxNWwtNS01IDEuNDEtMS40MUwxMCAxNC4xN2w3LjU5LTcuNTlMMTkgOGwtOSA5eiIvPjwvc3ZnPg==)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![make.fun best space exploration game](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/GH-JY/space-exploration-game/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/GH-JY/space-exploration-game/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-22%2B-brightgreen?logo=node.js)](https://nodejs.org/)
 
@@ -41,7 +43,7 @@ Writes the dossier to `out/`.
 
 | Discovery | Victory |
 |-----------|---------|
-| ![discovery](screenshots/03-discovery.jpg) | ![victory](screenshots/04-victory.png) |
+| ![discovery](screenshots/03-discovery.jpg) | ![victory](screenshots/04-victory.jpg) |
 
 ## Competition
 
